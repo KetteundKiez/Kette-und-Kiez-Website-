@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kette & Kiez | Das Veloatelier Lichtenrade</title>
+    <style>
+        :root {
+            --bg-color: #1a1a1a;
+            --accent-color: #b08d57; /* Bronze/Gold Ton passend zum Logo */
+            --text-color: #e0e0e0;
+            --industrial-gray: #2d2d2d;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&q=80'); /* Platzhalter für euer Werkstatt-Bild */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .logo {
+            max-width: 250px;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 10px rgba(0,0,0,0.5));
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+
+        .slogan {
+            font-size: 1.5rem;
+            font-weight: 300;
+            margin-top: 10px;
+            letter-spacing: 2px;
+        }
+
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .team-member {
+            background: var(--industrial-gray);
+            padding: 20px;
+            border-radius: 8px;
+            border-bottom: 3px solid var(--accent-color);
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #fff;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 30px;
+            transition: transform 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            background-color: #967546;
+        }
+
+        /* Instagram Feed Platzhalter */
+        .instagram-feed {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .insta-placeholder {
+            width: 100%;
+            aspect-ratio: 1/1;
+            background-color: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        footer {
+            padding: 40px;
+            background: #000;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div style="font-size: 50px; color: var(--accent-color); font-weight: bold;">KETTE & KIEZ</div>
+    <h1>Dein Kiez. Dein Rad.</h1>
+    <p class="slogan">Veloatelier Berlin-Lichtenrade</p>
+    <a href="#kontakt" class="cta-button">Termin vereinbaren</a>
+</header>
+
+<section id="ueber-uns">
+    <h2>Drei Freunde. Eine Leidenschaft.</h2>
+    <p>Wir sind kein gewöhnlicher Fahrradladen. Im Herzen von Lichtenrade, direkt im Garten, schrauben wir an dem, was wir lieben: Vintage-Stahl, moderne Custom-Aufbauten und echte Handarbeit.</p>
+    
+    <div class="team-grid">
+        <div class="team-member">
+            <h3>Handwerk</h3>
+            <p>Vom Rahmenbau bis zum Service – wir wissen, wie man Metall zum Glänzen bringt.</p>
+        </div>
+        <div class="team-member">
+            <h3>Herzblut</h3>
+            <p>Jedes Rad, das unser Atelier verlässt, ist ein Unikat mit Geschichte.</p>
+        </div>
+        <div class="team-member">
+            <h3>Heimat</h3>
+            <p>Wir lieben Lichtenrade und bringen unseren Kiez stilvoll auf zwei Räder.</p>
+        </div>
+    </div>
+</section>
+
+<section id="instagram">
+    <h2>Folgt unserem Prozess</h2>
+    <p>Direkt aus der Werkstatt auf euer Display.</p>
+    <div class="instagram-feed">
+        <div class="insta-placeholder">Bild 1</div>
+        <div class="insta-placeholder">Bild 2</div>
+        <div class="insta-placeholder">Bild 3</div>
+    </div>
+    <a href="https://instagram.com/dein-account" target="_blank" style="color: var(--accent-color); text-decoration: none; margin-top: 20px; display: block;">@ketteundkiez auf Instagram</a>
+</section>
+
+<section id="kontakt" style="background: var(--industrial-gray); max-width: 100%;">
+    <h2>Lust auf eine Probefahrt?</h2>
+    <p>Besuch uns in unserem Garten-Atelier in Lichtenrade. Wir freuen uns auf dein Projekt!</p>
+    <a href="https://www.kleinanzeigen.de" class="cta-button">Unsere Bikes auf Kleinanzeigen</a>
+    <p style="margin-top: 20px;">Oder schreib uns direkt per WhatsApp: <br><strong>0123 / 4567890</strong></p>
+</section>
+
+<footer>
+    &copy; 2026 Kette & Kiez Veloatelier | Berlin-Lichtenrade | Impressum
+</footer>
+
+</body>
+</html>
